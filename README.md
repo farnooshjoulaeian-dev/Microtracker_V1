@@ -1,3 +1,10 @@
+## Application Interface
+
+![MicroTracker GUI](microtracker_gui.png)
+
+*MicroTracker interface for semi-automated bacterial 
+tracking, trajectory visualization, and interactive correction.*
+
 # MicroTracker
 
 MicroTracker is a semi-automatic single-cell tracking application for a microscopy videos. It combines simple distance-based automatic linking with manual supervision and trajectory correction through a PyQt graphical interface.
