@@ -1,9 +1,3 @@
-## Application Interface
-
-![MicroTracker GUI](microtracker_gui.png)
-
-*MicroTracker interface for semi-automated bacterial 
-tracking, trajectory visualization, and interactive correction.*
 
 # MicroTracker
 
@@ -11,6 +5,14 @@ MicroTracker is a semi-automatic single-cell tracking application for a microsco
 
 The software records the user's clicked coordinates for manual points and contour centroids for AUTO points. When contour area is zero, AUTO uses the foreground-pixel centroid instead. Short missing intervals can be filled with constant-velocity predictions. The software does not interpolate between future and past detections.
 
+## Application Interface
+
+<p align="center">
+  <img src="microtracker_gui.png" width="600">
+</p>
+
+*MicroTracker interface for semi-automated bacterial 
+tracking, trajectory visualization, and interactive correction.*
 ## Features
 
 - Interactive tracking of a selected microorganism
